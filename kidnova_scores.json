@@ -1,0 +1,507 @@
+{
+    "coins": 9.0,
+    "xp": 835,
+    "login_streak": 1,
+    "last_login_date": "2026-11-27",
+    "best_score": 100,
+    "games": 5,
+    "best_streak": 10,
+    "hints_used": 2,
+    "fusions": 0,
+    "fusion_wins": 0,
+    "fusion_best": 0,
+    "adaptive_runs": 0,
+    "adaptive_wins": 0,
+    "shield": 0,
+    "academy_games": 1,
+    "academy_best": 50,
+    "academy_cards": 10,
+    "mission_date": "2026-11-27",
+    "mission_correct": 15,
+    "mission_target": 15,
+    "mission_reward_claimed": true,
+    "bookmarks": [
+        {
+            "subject": "Hindi",
+            "question": "KIDNOVA Hindi set 7485: What does '\u092c\u0939\u0941\u0935\u091a\u0928' mean?",
+            "options": [
+                "\u0915\u093e\u0930\u094d\u092f, \u0905\u0935\u0938\u094d\u0925\u093e \u092f\u093e \u0917\u0924\u093f \u092c\u0924\u093e\u0928\u0947 \u0935\u093e\u0932\u093e \u0936\u092c\u094d\u0926",
+                "\u0936\u092c\u094d\u0926 \u0915\u0947 \u0906\u0930\u0902\u092d \u092e\u0947\u0902 \u091c\u0941\u0921\u093c\u0928\u0947 \u0935\u093e\u0932\u093e \u0936\u092c\u094d\u0926\u093e\u0902\u0936",
+                "\u090f\u0915 \u0938\u0947 \u0905\u0927\u093f\u0915 \u0935\u0938\u094d\u0924\u0941 \u092f\u093e \u0935\u094d\u092f\u0915\u094d\u0924\u093f \u0915\u093e \u0930\u0942\u092a",
+                "\u0938\u0902\u091c\u094d\u091e\u093e \u0915\u0947 \u0938\u094d\u0925\u093e\u0928 \u092a\u0930 \u0906\u0928\u0947 \u0935\u093e\u0932\u0947 \u0936\u092c\u094d\u0926"
+            ],
+            "answer": 2,
+            "explanation": "\u092c\u0939\u0941\u0935\u091a\u0928 means \u090f\u0915 \u0938\u0947 \u0905\u0927\u093f\u0915 \u0935\u0938\u094d\u0924\u0941 \u092f\u093e \u0935\u094d\u092f\u0915\u094d\u0924\u093f \u0915\u093e \u0930\u0942\u092a.",
+            "difficulty": "Easy"
+        },
+        {
+            "subject": "Maths",
+            "question": "KIDNOVA Maths set 2647: What does 'Symmetry' mean?",
+            "options": [
+                "a closed flat shape made from line segments",
+                "a number represented out of 100",
+                "lines in the same plane that never meet",
+                "a balanced arrangement where matching parts mirror each other"
+            ],
+            "answer": 3,
+            "explanation": "Symmetry means a balanced arrangement where matching parts mirror each other.",
+            "difficulty": "Easy"
+        },
+        {
+            "subject": "Maths",
+            "question": "KIDNOVA Maths set 3268: What does 'Factor' mean?",
+            "options": [
+                "a comparison of two quantities by division",
+                "a number that divides another number exactly",
+                "a line across a circle through its centre",
+                "a number multiplied by itself three times"
+            ],
+            "answer": 1,
+            "explanation": "Factor means a number that divides another number exactly.",
+            "difficulty": "Easy"
+        }
+    ],
+    "echo_questions": [
+        {
+            "subject": "Maths",
+            "question": "94 + 33 = ?",
+            "options": [
+                "126",
+                "127",
+                "128",
+                "129"
+            ],
+            "answer": 1,
+            "explanation": "94 + 33 = 127.",
+            "difficulty": "Easy"
+        },
+        {
+            "subject": "Maths",
+            "question": "KIDNOVA Maths set 5023: What does 'Ratio' mean?",
+            "options": [
+                "a statement showing two expressions are equal",
+                "the bottom number in a fraction",
+                "the product of a number and an integer",
+                "a comparison of two quantities by division"
+            ],
+            "answer": 3,
+            "explanation": "Ratio means a comparison of two quantities by division.",
+            "difficulty": "Easy"
+        },
+        {
+            "subject": "Maths",
+            "question": "14 * 7 = ?",
+            "options": [
+                "100",
+                "99",
+                "97",
+                "98"
+            ],
+            "answer": 3,
+            "explanation": "14 * 7 = 98.",
+            "difficulty": "Medium"
+        }
+    ],
+    "creator_questions": [],
+    "played_questions": [
+        "kidnova maths set 4537: what does 'mean' mean?",
+        "kidnova maths set 7642: what does 'median' mean?",
+        "kidnova maths set 271: what does 'percentage' mean?",
+        "kidnova maths set 4132: what does 'angle' mean?",
+        "kidnova maths set 1189: what does 'decimal' mean?",
+        "kidnova maths set 7588: what does 'cube' mean?",
+        "kidnova maths set 7561: what does 'parallel lines' mean?",
+        "what is 144 divided by 12?",
+        "kidnova maths set 7318: what does 'factor' mean?",
+        "kidnova maths set 2269: what does 'perimeter' mean?",
+        "kidnova general knowledge set 9108: what does 'earth' mean?",
+        "kidnova artificial intelligence set 9049: what does 'computer vision' mean?",
+        "kidnova general knowledge set 2385: what does 'australia' mean?",
+        "what is the correct meaning of 'hallucination'?",
+        "kidnova artificial intelligence set 3136: what does 'ai ethics' mean?",
+        "kidnova artificial intelligence set 3892: what does 'chatbot' mean?",
+        "kidnova general knowledge set 3303: what does 'delhi' mean?",
+        "kidnova artificial intelligence set 1300: what does 'responsible ai' mean?",
+        "kidnova general knowledge set 5490: what does 'chess' mean?",
+        "kidnova general knowledge set 1899: what does 'oxygen' mean?",
+        "kidnova maths set 4726: what does 'prime number' mean?",
+        "kidnova maths set 4888: what does 'cube' mean?",
+        "kidnova maths set 8290: what does 'denominator' mean?",
+        "kidnova maths set 6292: what does 'median' mean?",
+        "kidnova maths set 2782: what does 'angle' mean?",
+        "kidnova maths set 7696: what does 'percentage' mean?",
+        "kidnova maths set 5590: what does 'denominator' mean?",
+        "kidnova maths set 6265: what does 'denominator' mean?",
+        "what is 29 - 17?",
+        "kidnova maths set 4510: what does 'fraction' mean?",
+        "kidnova hindi set 7485: what does '\u092c\u0939\u0941\u0935\u091a\u0928' mean?",
+        "kidnova science set 6815: which term matches this description: the control centre of a cell?",
+        "kidnova social studies set 2302: what does 'democracy' mean?",
+        "kidnova social studies set 3328: what does 'citizenship' mean?",
+        "kidnova science set 2459: what does 'renewable energy' mean?",
+        "kidnova social studies set 5992: which statement accurately describes 'migration'?",
+        "kidnova hindi set 9033: which term matches this description: \u0915\u093e\u0930\u094d\u092f, \u0905\u0935\u0938\u094d\u0925\u093e \u092f\u093e \u0917\u0924\u093f \u092c\u0924\u093e\u0928\u0947 \u0935\u093e\u0932\u093e \u0936\u092c\u094d\u0926?",
+        "kidnova social studies set 1852: which term matches this description: a system in which people elect representatives?",
+        "kidnova hindi set 3921: what does '\u0935\u093e\u0915\u094d\u092f' mean?",
+        "kidnova social studies set 3346: which statement accurately describes 'trade'?",
+        "kidnova social studies set 6190: what does 'continent' mean?",
+        "kidnova social studies set 2464: what does 'monument' mean?",
+        "kidnova science set 8174: which statement accurately describes 'atom'?",
+        "kidnova hindi set 600: what does '\u0935\u091a\u0928' mean?",
+        "kidnova social studies set 6316: which statement accurately describes 'longitude'?",
+        "kidnova hindi set 3615: which statement accurately describes '\u0938\u0930\u094d\u0935\u0928\u093e\u092e'?",
+        "kidnova social studies set 2023: which statement accurately describes 'renewable resource'?",
+        "kidnova hindi set 7773: which statement accurately describes '\u092a\u094d\u0930\u0924\u094d\u092f\u092f'?",
+        "kidnova social studies set 4237: which statement accurately describes 'erosion'?",
+        "kidnova hindi set 8943: what does '\u0915\u093e\u0935\u094d\u092f' mean?",
+        "kidnova maths set 5725: what does 'equation' mean?",
+        "kidnova maths set 2647: what does 'symmetry' mean?",
+        "kidnova maths set 2998: what does 'ratio' mean?",
+        "kidnova maths set 5320: what does 'square root' mean?",
+        "32 - 14 = ?",
+        "59 - 28 = ?",
+        "96 - 62 = ?",
+        "76 - 46 = ?",
+        "78 + 82 = ?",
+        "78 - 37 = ?",
+        "kidnova maths set 5779: what does 'probability' mean?",
+        "kidnova maths set 1459: what does 'multiple' mean?",
+        "kidnova maths set 9397: what does 'symmetry' mean?",
+        "kidnova maths set 8101: what does 'prime number' mean?",
+        "kidnova maths set 5185: what does 'fraction' mean?",
+        "kidnova maths set 2755: what does 'integer' mean?",
+        "94 + 88 = ?",
+        "kidnova maths set 2836: what does 'parallel lines' mean?",
+        "kidnova maths set 1243: what does 'factor' mean?",
+        "87 + 41 = ?",
+        "which term matches this accurate description: the control centre of a cell?",
+        "kidnova science set 6329: which term matches this description: a force that opposes motion between surfaces?",
+        "kidnova science set 7058: which term matches this description: an object that produces a magnetic field?",
+        "kidnova science set 1874: which term matches this description: the smallest unit of an element?",
+        "kidnova science set 1334: which term matches this description: energy from sources that are naturally replenished?",
+        "kidnova science set 6626: which term matches this description: the gas plants use during photosynthesis?",
+        "kidnova science set 8462: which term matches this description: a community of organisms interacting with their environment?",
+        "kidnova science set 4142: which term matches this description: the gas needed for aerobic human respiration?",
+        "kidnova science set 5762: which term matches this description: a community of organisms interacting with their environment?",
+        "kidnova science set 3791: which term matches this description: a sequence showing how energy passes between organisms?",
+        "kidnova science set 2630: which term matches this description: light bouncing from a surface?",
+        "kidnova science set 5276: which term matches this description: the gas plants use during photosynthesis?",
+        "kidnova science set 3764: which term matches this description: light bending when it crosses into another medium?",
+        "kidnova science set 7031: which term matches this description: water vapour changing into liquid?",
+        "kidnova science set 5330: which term matches this description: light bouncing from a surface?",
+        "kidnova science set 1442: which term matches this description: the gas needed for aerobic human respiration?",
+        "kidnova science set 6950: which term matches this description: a material that allows heat or electricity to pass through it?",
+        "kidnova science set 3737: which term matches this description: a community of organisms interacting with their environment?",
+        "kidnova science set 3683: which term matches this description: an object that produces a magnetic field?",
+        "kidnova science set 6032: which term matches this description: the natural home of a plant or animal?",
+        "71 - 13 = ?",
+        "88 + 68 = ?",
+        "kidnova maths set 7993: what does 'factor' mean?",
+        "35 - 18 = ?",
+        "93 + 61 = ?",
+        "30 - 19 = ?",
+        "26 - 23 = ?",
+        "kidnova maths set 7399: what does 'circumference' mean?",
+        "96 + 96 = ?",
+        "95 + 24 = ?",
+        "kidnova coding set 7725: what does 'set' mean?",
+        "kidnova coding set 8076: what does 'argument' mean?",
+        "kidnova coding set 3000: what does 'set' mean?",
+        "what does nums[1:4] select?",
+        "kidnova coding set 6051: what does 'argument' mean?",
+        "kidnova coding set 8157: what does 'boolean' mean?",
+        "kidnova coding set 5511: what does 'conditional' mean?",
+        "kidnova coding set 8400: what does 'set' mean?",
+        "kidnova coding set 2325: what does 'set' mean?",
+        "kidnova coding set 7644: what does 'api' mean?",
+        "24 - 17 = ?",
+        "kidnova maths set 6346: what does 'percentage' mean?",
+        "52 - 28 = ?",
+        "68 + 18 = ?",
+        "71 - 21 = ?",
+        "kidnova maths set 3376: what does 'prime number' mean?",
+        "kidnova maths set 4402: what does 'polygon' mean?",
+        "61 + 26 = ?",
+        "48 - 15 = ?",
+        "kidnova maths set 7723: what does 'ratio' mean?",
+        "21 + 26 = ?",
+        "kidnova maths set 4996: what does 'percentage' mean?",
+        "60 + 44 = ?",
+        "89 + 37 = ?",
+        "24 + 13 = ?",
+        "kidnova maths set 1486: what does 'parallel lines' mean?",
+        "kidnova maths set 4915: what does 'denominator' mean?",
+        "kidnova maths set 487: what does 'mean' mean?",
+        "kidnova maths set 7480: what does 'integer' mean?",
+        "kidnova maths set 6211: what does 'parallel lines' mean?",
+        "kidnova maths set 1432: what does 'angle' mean?",
+        "11 - 10 = ?",
+        "93 - 38 = ?",
+        "63 - 17 = ?",
+        "kidnova maths set 3916: what does 'variable' mean?",
+        "19 + 22 = ?",
+        "74 + 72 = ?",
+        "kidnova maths set 9451: what does 'prime number' mean?",
+        "43 + 41 = ?",
+        "82 + 57 = ?",
+        "17 + 66 = ?",
+        "78 - 61 = ?",
+        "kidnova maths set 946: what does 'percentage' mean?",
+        "90 + 76 = ?",
+        "kidnova maths set 1729: what does 'probability' mean?",
+        "99 - 69 = ?",
+        "kidnova maths set 4429: what does 'probability' mean?",
+        "kidnova maths set 3268: what does 'factor' mean?",
+        "92 - 60 = ?",
+        "89 - 53 = ?",
+        "kidnova maths set 4564: what does 'decimal' mean?",
+        "what is 9 x 7?",
+        "94 + 33 = ?",
+        "kidnova maths set 3889: what does 'decimal' mean?",
+        "kidnova maths set 5023: what does 'ratio' mean?",
+        "2 * 6 = ?",
+        "14 * 7 = ?",
+        "5 * 11 = ?",
+        "kidnova maths set 4708: which term matches this description: a line across a circle through its centre?"
+    ],
+    "topic_mastery": {
+        "Maths": {
+            "Easy": {
+                "attempted": 67,
+                "correct": 26
+            },
+            "Medium": {
+                "attempted": 3,
+                "correct": 2
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "Science": {
+            "Easy": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Medium": {
+                "attempted": 15,
+                "correct": 15
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "Coding": {
+            "Easy": {
+                "attempted": 1,
+                "correct": 0
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "Artificial Intelligence": {
+            "Easy": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "English": {
+            "Easy": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "Hindi": {
+            "Easy": {
+                "attempted": 2,
+                "correct": 2
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "Social Studies": {
+            "Easy": {
+                "attempted": 2,
+                "correct": 1
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "Information Technology": {
+            "Easy": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        },
+        "General Knowledge": {
+            "Easy": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Medium": {
+                "attempted": 0,
+                "correct": 0
+            },
+            "Hard": {
+                "attempted": 0,
+                "correct": 0
+            }
+        }
+    },
+    "subject_streaks": {
+        "Maths": 1,
+        "Science": 15,
+        "Coding": 0,
+        "Artificial Intelligence": 0,
+        "English": 0,
+        "Hindi": 2,
+        "Social Studies": 0,
+        "Information Technology": 0,
+        "General Knowledge": 0
+    },
+    "confidence": {
+        "sure_correct": 0,
+        "sure_wrong": 1,
+        "unsure_correct": 0,
+        "unsure_wrong": 2
+    },
+    "history": [
+        {
+            "date": "2026-11-26",
+            "mode": "Quiz",
+            "subjects": [
+                "Maths"
+            ],
+            "accuracy": 0.0,
+            "duration_seconds": 66,
+            "correct": 0,
+            "total": 10,
+            "reflection": null
+        },
+        {
+            "date": "2026-11-26",
+            "mode": "Quiz",
+            "subjects": [
+                "Maths"
+            ],
+            "accuracy": 0.0,
+            "duration_seconds": 43,
+            "correct": 0,
+            "total": 10,
+            "reflection": null
+        },
+        {
+            "date": "2026-11-26",
+            "mode": "Bookmarks",
+            "subjects": [
+                "Hindi"
+            ],
+            "accuracy": 100.0,
+            "duration_seconds": 12,
+            "correct": 1,
+            "total": 1,
+            "reflection": null
+        },
+        {
+            "date": "2026-11-27",
+            "mode": "Quiz",
+            "subjects": [
+                "Science"
+            ],
+            "accuracy": 100.0,
+            "duration_seconds": 88,
+            "correct": 10,
+            "total": 10,
+            "reflection": null
+        },
+        {
+            "date": "2026-11-27",
+            "mode": "Echo",
+            "subjects": [
+                "Maths"
+            ],
+            "accuracy": 88.9,
+            "duration_seconds": 114,
+            "correct": 8,
+            "total": 9
+        }
+    ],
+    "active_days": [
+        "2026-11-26",
+        "2026-11-27"
+    ],
+    "theme": "Ocean",
+    "font_scale": 1.0,
+    "sound_effects": true,
+    "pilot_inventory": [
+        "Nova"
+    ],
+    "equipped_pilot": "Nova",
+    "daily_contracts": {
+        "date": "2026-11-27",
+        "correct_answers": 15,
+        "completed_quizzes": 1,
+        "high_score_quizzes": 1,
+        "claimed": []
+    },
+    "campaign": {
+        "unlocked_stage": 0,
+        "stage_stars": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "relics": [],
+        "completed_100": []
+    }
+}
